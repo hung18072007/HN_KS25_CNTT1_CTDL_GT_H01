@@ -3,8 +3,8 @@
 - **Mã đề:** 08
 - **Họ tên:**LÊ VĂN HÙNG
 - **Lớp:**CNT11
-- **Link repository:**
-- **Công cụ AI đã dùng (ChatGPT/Claude/Gemini):**
+- **Link repository:**https://github.com/hung18072007/HN_KS25_CNTT1_CTDL_GT_H01.git
+- **Công cụ AI đã dùng (ChatGPT/Claude/Gemini):**GEMINI
 - **Link trò chuyện (Share), mỗi cuộc trò chuyện một dòng:**https://share.gemini.google/jQptAkh7W0xR
 
 ## 4.6. Đơn giặt rời hàng chờ
